@@ -220,7 +220,7 @@ msgstr "Uneix paraules utilitzant \"+\" per AND o bé \"-\" per NOT"
 
 msgctxt "model:ir.action,name:act_whoosh_field_form"
 msgid "Whoosh Field"
-msgstr "Camp Woosh"
+msgstr "Camp de Whoosh"
 
 msgctxt "model:ir.action,name:act_whoosh_fields"
 msgid "Fields"
@@ -268,7 +268,7 @@ msgstr "Esquema"
 
 msgctxt "model:whoosh.field,name:"
 msgid "Whoosh Field"
-msgstr "Camp Woosh"
+msgstr "Camp de Whoosh"
 
 msgctxt "model:whoosh.schema,name:"
 msgid "Whoosh Schema"
@@ -288,7 +288,7 @@ msgstr "Inici Whoosh Esquema"
 
 msgctxt "view:whoosh.field:"
 msgid "Whoosh Field"
-msgstr "Camp Woosh"
+msgstr "Camp de Whoosh"
 
 msgctxt "view:whoosh.schema.start:"
 msgid "Searching"
@@ -333,3 +333,35 @@ msgstr "Cancel·la"
 msgctxt "wizard_button:whoosh.search,start,open_:"
 msgid "Search"
 msgstr "Cerca"
+
+msgctxt "model:ir.model.button,string:create_schema_button"
+msgid "Create Schema"
+msgstr "Crea un esquema"
+
+msgctxt "model:ir.model.button,string:generate_index_button"
+msgid "Generate Index"
+msgstr "Genera l'índex"
+
+msgctxt "model:ir.model.button,string:remove_schema_button"
+msgid "Remove Schema"
+msgstr "Elimina l'esquema"
+
+msgctxt "model:whoosh.field,string:"
+msgid "Whoosh Field"
+msgstr "Camp de Whoosh"
+
+msgctxt "model:whoosh.schema,string:"
+msgid "Whoosh Schema"
+msgstr "Esquema de Whoosh"
+
+msgctxt "model:whoosh.schema-res.group,string:"
+msgid "Whoosh Schema - Group"
+msgstr "Esquema de Whoosh - Grup"
+
+msgctxt "model:whoosh.schema-whoosh.lang,string:"
+msgid "Whoosh Schema - Whoosh Lang"
+msgstr "Esquema de Whoosh - Idioma"
+
+msgctxt "model:whoosh.schema.start,string:"
+msgid "Whoosh Schema Start"
+msgstr "Inici de l'esquema de Whoosh"
